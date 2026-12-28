@@ -1,0 +1,79 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>The Blood Moon</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0405;--card:#1d090b;--line:#6e2a25;--copper:#f2a990;--blood:#b3121f}
+body{margin:0;background:var(--bg);color:var(--copper);font:500 19px/1.5 "Cormorant Garamond",serif;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+main{max-width:520px;margin:auto}section{display:none}section.on{display:block}
+img{display:block;width:100%}.pad{padding:8px 18px;text-align:center}h2{margin:12px 0}
+.poem{font-style:italic;white-space:pre-line}
+button{font:700 20px "Cormorant Garamond",serif;color:var(--copper);background:var(--card);border:1px solid var(--line);border-radius:10px;cursor:pointer}
+button:focus-visible{outline:2px solid var(--copper)}
+.list button{display:block;width:100%;padding:18px;margin:10px 0}
+.art{position:relative}.art button{position:absolute;left:53%;width:42%;height:13.9%;background:transparent;border-color:transparent}
+nav{position:fixed;left:0;right:0;bottom:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;border-radius:0;padding:18px 0;font-size:15px;background:none}
+nav button.on{background:var(--blood);color:#fff}
+.bar{height:10px;background:var(--card);border:1px solid var(--line)}.bar i{display:block;height:100%;background:var(--blood);width:0}
+.text{text-align:left;white-space:pre-line}
+</style></head><body><main>
+<section id="home" class="on"><img src="welcome.jpg" alt="The Blood Moon, добро пожаловать"><div class="pad"><h2 id="hello"></h2>
+<p class="poem">Под кроваво-красной луной пробуждается ночь,
+алый свет разливается по всему миру, предвещая ужасное бедствие.
+Кровь льется темным вином, собирается в лужах,
+запах меди смешивается с ночным воздухом, опьяняя.
+Глаза блестят в тени, дикие и немигающие,
+хищники и жертвы заперты в танце смерти.
+Луна наблюдает равнодушным взглядом,
+устремляя свой зловещий взор на хаос внизу.
+Ни убежища, ни спасения, только бесконечная ночь и ужасы, которые она несет.</p></div></section>
+
+<section id="plan"><div class="art"><img src="schedule.jpg" alt="График вкладов">
+<button style="top:26.9%" aria-label="Записаться в график" data-url="https://t.me/the_BloodMoonbot"></button>
+<button style="top:43.8%" aria-label="Что это такое?" data-go="help"></button></div></section>
+
+<section id="help" class="pad"><h2>Как работает график</h2><div class="text">💙 Записаться можно не больше 4 раз в неделю, не более одного слота в день.
+💙 График работает каждый день круглосуточно, время московское.
+💙 За 10 минут до записи придёт уведомление. Без подтверждения запись аннулируется❗
+💙 Нет вкладов через 15 минут после начала — ставится пропуск.
+💙 Мешающего на вкладах в первый раз штрафуют на 2S карты, при повторе штраф удваивается.
+💙 За пропуск своего времени по графику штраф 5S карт.
+💙 За систематические пропуски — бан и потеря права записи.
+🛑 Перед записью введи в боте свой игровой ник с Мангабаффа.
+👑 Во время Топа глава клана может отменить любые записи, если это нужно для победы.
+
+📅 Расписание на неделю вперёд — в боте @the_BloodMoonbot. Проверяй баланс карт и влетай! 🚀
+
+☝️ Если случились технические неполадки с отметкой на ручной вклад или не получилось отменить запись из-за важных дел, напиши стражам или в общий чат.
+Если можешь вносить только половину забронированного времени, после окончания напиши в общий чат, что вклады свободны.</div>
+<h2>Стража</h2><div class="list"><button data-url="https://t.me/God_is_no_moree">@God_is_no_moree</button><button data-url="https://t.me/ShikaritiBoy">@ShikaritiBoy</button><button data-url="https://t.me/Silina_Black">@Silina_Black</button></div></section>
+
+<section id="lore" class="pad list"><h2>Лор</h2><button data-soon>4 столпа управления</button><button data-soon>История мира</button><button data-soon>Хроники сумасшедшего</button></section>
+
+<section id="info" class="pad list"><h2>Информация</h2><button data-url="https://mangabuff.ru/guide">По сайту</button><button data-soon>Правила клуба</button><button data-url="https://mangabuff.ru/messages/1">А у меня вопрос</button><button data-url="https://mangabuff.ru/updates">Обновления на сайте</button></section>
+
+<section id="shop" class="pad list"><h2 id="who">Магазин</h2>
+<div id="stats" hidden><h2 id="rank"></h2><div class="bar"><i id="fill"></i></div><p id="next"></p><p class="text" id="nums"></p></div>
+<p id="note">Загрузка…</p>
+<button data-bot="balance">Обменять валюту</button><button data-bot="offer">Предложить карту</button><button data-url="https://mangabuff.ru/pro">Подарить Про на аккаунт</button></section>
+</main>
+<nav><button data-go="home" class="on">Главная</button><button data-go="plan">График</button><button data-go="lore">Лор</button><button data-go="info">Информация</button><button data-go="shop">Магазин</button></nav>
+<script>
+const tg=window.Telegram&&Telegram.WebApp,$=id=>document.getElementById(id);let bot="BloodMoonDomain_bot";
+tg&&tg.ready();tg&&tg.expand();
+const open=u=>!tg?location.href=u:u.startsWith("https://t.me/")?tg.openTelegramLink(u):tg.openLink(u);
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;const d=b.dataset;
+if(d.go){document.querySelectorAll("section,nav button").forEach(x=>x.classList.toggle("on",x.id===d.go||x.dataset.go===d.go));scrollTo(0,0)}
+else if(d.url)open(d.url);
+else if(d.bot){open(`https://t.me/${bot}?start=${d.bot}`);tg&&tg.close()}
+else if("soon" in d)tg&&tg.showAlert?tg.showAlert("Раздел скоро откроется."):b.textContent="Скоро откроется"});
+fetch("api/me",{headers:{"X-Init-Data":tg?tg.initData:""}}).then(r=>r.json()).then(d=>{
+if(d.error){$("note").textContent=d.error;return}
+bot=d.bot;$("hello").textContent="Добро пожаловать, "+d.name+"!";$("who").textContent=d.name;
+const s=d.stats;if(!s){$("note").textContent=d.registered?"Глава ещё не внёс твои вклады.":"Зарегистрируйся: нажми «Обменять валюту».";return}
+$("note").hidden=true;$("stats").hidden=false;$("rank").textContent="Ранг: "+s.rank;$("fill").style.width=s.progress*100+"%";
+$("next").textContent=s.next?`До ранга «${s.next}»: ${s.left}`:"Высший ранг";
+$("nums").textContent=`Вклады за всё время: ${s.total}\nЗа 24 часа: ${s.day}\nКристаллы крови: ${s.crystals} 🩸`;
+}).catch(()=>$("note").textContent="Нет связи с сервером. Открой приложение ещё раз.");
+</script></body></html>
